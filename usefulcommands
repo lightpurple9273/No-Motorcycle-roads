@@ -1,0 +1,2 @@
+grep -E 'txt">(.*)～<br />(.*)</td>' area-119-123.html 
+sed -nE 's|.*txt">(.*)～<br />(.*)</td>|path:\n  from: \1\n  to: \2|p' area-119-123.html
