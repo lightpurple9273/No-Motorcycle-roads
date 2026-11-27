@@ -5,7 +5,7 @@ path:
   to: 江東区新木場4丁目1番先まで（新木場立体東行）
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
       pb: !4v1795790799223
-    route: !4v1795790799223
+  route: !4v1795790799223
 path:
   from: 江東区新木場4丁目1番先から
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
@@ -13,7 +13,7 @@ path:
   to: 江東区辰巳3丁目2番先まで（新木場立体西行）
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
       pb: !4v1795790799223
-    route: !4v1795790799223
+  route: !4v1795790799223
 path:
   from: 品川区八潮3丁目2番先から
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
@@ -21,7 +21,7 @@ path:
   to: 大田区東海3丁目2番先まで
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
       pb: !4v1795790799223
-    route: !4v1795790799223
+  route: !4v1795790799223
 path:
   from: 大田区東海2丁目2番先から
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
@@ -29,7 +29,7 @@ path:
   to: 大田区東海2丁目2番先まで（大井環七立体東行）
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
       pb: !4v1795790799223
-    route: !4v1795790799223
+  route: !4v1795790799223
 path:
   from: 江東区青海3丁目先中防大橋南詰交差点から
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
@@ -37,7 +37,7 @@ path:
   to: 江東区若洲3丁目2番先東京ゲートブリッジ出口まで
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
       pb: !4v1795790799223
-    route: !4v1795790799223
+  route: !4v1795790799223
 path:
   from: 北区王子3丁目21番先から
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
@@ -45,7 +45,7 @@ path:
   to: 北区豊島1丁目30番2号先まで（尾長橋トンネル内）
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
       pb: !4v1795790799223
-    route: !4v1795790799223
+  route: !4v1795790799223
 path:
   from: 葛飾区西新小岩2丁目1番先から
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
@@ -53,7 +53,7 @@ path:
   to: 葛飾区東新小岩3丁目11番先まで
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
       pb: !4v1795790799223
-    route: !4v1795790799223
+  route: !4v1795790799223
 path:
   from: 西多摩郡瑞穂町長岡1丁目10番1号先から
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
@@ -61,7 +61,7 @@ path:
   to: 西多摩郡瑞穂町大字箱根ケ崎1230番1号先まで
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
       pb: !4v1795790799223
-    route: !4v1795790799223
+  route: !4v1795790799223
 path:
   from: 西多摩郡瑞穂町大字箱根ケ崎1299番先から
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
@@ -69,7 +69,7 @@ path:
   to: 西多摩郡瑞穂町箱根ケ崎東松原27番18号先まで
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
       pb: !4v1795790799223
-    route: !4v1795790799223
+  route: !4v1795790799223
 path:
   from: 練馬区春日町2丁目7番18号先から
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
@@ -77,7 +77,7 @@ path:
   to: 練馬区春日町5丁目33番先まで（練馬春日町トンネル内）
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
       pb: !4v1795790799223
-    route: !4v1795790799223
+  route: !4v1795790799223
 path:
   from: 杉並区今川1丁目12番先から
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
@@ -85,7 +85,7 @@ path:
   to: 練馬区貫井4丁目29番先まで（環状八号線井荻トンネル及び練馬トンネル内、外回り）
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
       pb: !4v1795790799223
-    route: !4v1795790799223
+  route: !4v1795790799223
 path:
   from: 板橋区若木2丁目26番先南側から
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
@@ -93,7 +93,7 @@ path:
   to: 練馬区錦2丁目23番5号先まで（北町若木トンネル、練馬北町陸橋）
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
       pb: !4v1795790799223
-    route: !4v1795790799223
+  route: !4v1795790799223
 path:
   from: 練馬区貫井4丁目29番23号先から
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
@@ -101,7 +101,7 @@ path:
   to: 練馬区南田中2丁目20番3号先まで。（練馬トンネル内内回り）
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
       pb: !4v1795790799223
-    route: !4v1795790799223
+  route: !4v1795790799223
 path:
   from: 中央区日本橋本町4丁目11番2号先から
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
@@ -109,7 +109,7 @@ path:
   to: 中央区日本橋本町2丁目7番1号先まで
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
       pb: !4v1795790799223
-    route: !4v1795790799223
+  route: !4v1795790799223
 path:
   from: 江東区青海4丁目5番先から
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
@@ -117,7 +117,7 @@ path:
   to: 中央防波堤を経て大田区城南島3丁目2番先まで
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
       pb: !4v1795790799223
-    route: !4v1795790799223
+  route: !4v1795790799223
 path:
   from: 多摩市和田1731番地先から
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
@@ -125,7 +125,7 @@ path:
   to: 日野市落川851番地先まで（アンダーパス）
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
       pb: !4v1795790799223
-    route: !4v1795790799223
+  route: !4v1795790799223
 path:
   from: 墨田区堤通2丁目6番9号先から
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
@@ -133,7 +133,7 @@ path:
   to: 墨田区堤通2丁目10番18号先まで（鐘ケ渕アンダーパス）
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
       pb: !4v1795790799223
-    route: !4v1795790799223
+  route: !4v1795790799223
 path:
   from: 品川区八潮3丁目2番先国道分岐部から
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
@@ -141,7 +141,7 @@ path:
   to: 港区台場2丁目3番2号先まで
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
       pb: !4v1795790799223
-    route: !4v1795790799223
+  route: !4v1795790799223
 path:
   from: 大田区羽田空港3丁目6番先南行周回道路横浜ONランプとの分流部から
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
@@ -149,7 +149,7 @@ path:
   to: 大田区羽田空港3丁目6番先首都高湾岸線横浜方面環八料金所手前合流部まで
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
       pb: !4v1795790799223
-    route: !4v1795790799223
+  route: !4v1795790799223
 path:
   from: 大田区羽田空港3丁目3番先東京ONランプ西ターミナル2階循環道路　北側分流部から
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
@@ -157,7 +157,7 @@ path:
   to: 大田区羽田空港3丁目3番先東京ONランプ1階からの合流部まで
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
       pb: !4v1795790799223
-    route: !4v1795790799223
+  route: !4v1795790799223
 path:
   from: 大田区羽田空港3丁目3番先東京ONランプ1階管制塔南側分流部から
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
@@ -165,7 +165,7 @@ path:
   to: 大田区羽田空港3丁目1番先首都高湾岸線東行合流部まで
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
       pb: !4v1795790799223
-    route: !4v1795790799223
+  route: !4v1795790799223
 path:
   from: 世田谷区八幡山2丁目7番先から
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
@@ -173,7 +173,7 @@ path:
   to: 世田谷区八幡山2丁目7番先まで
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
       pb: !4v1795790799223
-    route: !4v1795790799223
+  route: !4v1795790799223
 path:
   from: 練馬区早宮2丁目16番31号先から
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
@@ -181,7 +181,7 @@ path:
   to: 練馬区北町7丁目6番30号先まで（平和台トンネル）
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
       pb: !4v1795790799223
-    route: !4v1795790799223
+  route: !4v1795790799223
 path:
   from: 港区新橋4丁目23番先地下道入口から
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
@@ -189,7 +189,7 @@ path:
   to: 港区新橋4丁目26番先環状二号線地下合流まで
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
       pb: !4v1795790799223
-    route: !4v1795790799223
+  route: !4v1795790799223
 path:
   from: 大田区令和島1丁目3番先から
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
@@ -197,7 +197,7 @@ path:
   to: 大田区令和島1丁目3番先まで
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
       pb: !4v1795790799223
-    route: !4v1795790799223
+  route: !4v1795790799223
 path:
   from: 大田区令和島2丁目1番先から
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
@@ -205,7 +205,7 @@ path:
   to: 江東区海の森3丁目無番地先まで
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
       pb: !4v1795790799223
-    route: !4v1795790799223
+  route: !4v1795790799223
 path:
   from: 江東区海の森2丁目4番先から
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
@@ -213,7 +213,7 @@ path:
   to: 江東区有明4丁目6番先まで（東京港海の森トンネル・北行）
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
       pb: !4v1795790799223
-    route: !4v1795790799223
+  route: !4v1795790799223
 path:
   from: 江東区有明4丁目8番先から
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
@@ -221,7 +221,7 @@ path:
   to: 江東区海の森3丁目4番先まで（東京港海の森トンネル・南行）
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
       pb: !4v1795790799223
-    route: !4v1795790799223
+  route: !4v1795790799223
 path:
   from: 品川区八潮3丁目2番先から
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
@@ -229,7 +229,7 @@ path:
   to: 品川区八潮3丁目2番先国道合流部まで
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
       pb: !4v1795790799223
-    route: !4v1795790799223
+  route: !4v1795790799223
 path:
   from: 杉並区高井戸西1丁目7番2号先から
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
@@ -237,7 +237,7 @@ path:
   to: 杉並区高井戸東2丁目1番1号先まで（上高井戸陸橋）
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
       pb: !4v1795790799223
-    route: !4v1795790799223
+  route: !4v1795790799223
 path:
   from: 杉並区下高井戸5丁目10番16号先から
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
@@ -245,7 +245,7 @@ path:
   to: 杉並区下高井戸4丁目6番4号先まで（下高井戸陸橋）
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
       pb: !4v1795790799223
-    route: !4v1795790799223
+  route: !4v1795790799223
 path:
   from: 新宿区高田馬場4丁目24番1号先
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
@@ -253,7 +253,7 @@ path:
   to: 新宿区高田馬場1丁目20番1号先（アンダーパス内）
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
       pb: !4v1795790799223
-    route: !4v1795790799223
+  route: !4v1795790799223
 path:
   from: 渋谷区千駄ヶ谷5丁目21番先
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
@@ -261,7 +261,7 @@ path:
   to: 新宿区内藤町11番地4先（トンネル）
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
       pb: !4v1795790799223
-    route: !4v1795790799223
+  route: !4v1795790799223
 path:
   from: 港区東新橋1丁目8番1号先内回り入路
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
@@ -269,7 +269,7 @@ path:
   to: 中央区銀座8丁目21番先内回り合流
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
       pb: !4v1795790799223
-    route: !4v1795790799223
+  route: !4v1795790799223
 path:
   from: 大田区羽田空港2丁目無番地先都県境
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
@@ -277,7 +277,7 @@ path:
   to: 大田区羽田空港2丁目8番先（多摩川スカイブリッジ）（車道）
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
       pb: !4v1795790799223
-    route: !4v1795790799223
+  route: !4v1795790799223
 path:
   from: 中央区築地5丁目2番先地下道入り口
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
@@ -285,7 +285,7 @@ path:
   to: 港区虎ノ門1丁目22番先地下道出口
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
       pb: !4v1795790799223
-    route: !4v1795790799223
+  route: !4v1795790799223
 path:
   from: 大田区羽田空港2丁目6番先
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
@@ -293,7 +293,7 @@ path:
   to: 大田区羽田空港2丁目11番先
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
       pb: !4v1795790799223
-    route: !4v1795790799223
+  route: !4v1795790799223
 path:
   from: 江東区青海1丁目2番先
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
@@ -301,7 +301,7 @@ path:
   to: 品川区八潮2丁目1番先
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
       pb: !4v1795790799223
-    route: !4v1795790799223
+  route: !4v1795790799223
 path:
   from: 江東区青海1丁目1番先ウエストパークブリッジ下合流部
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
@@ -309,7 +309,7 @@ path:
   to: 品川区八潮2丁目1番先北部陸橋下
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
       pb: !4v1795790799223
-    route: !4v1795790799223
+  route: !4v1795790799223
 path:
   from: 江東区青海1丁目1番先
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
@@ -317,7 +317,7 @@ path:
   to: 江東区青海1丁目1番先ウエストパークブリッジ下合流部
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
       pb: !4v1795790799223
-    route: !4v1795790799223
+  route: !4v1795790799223
 path:
   from: 稲城市矢野口3266番地先から
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
@@ -325,7 +325,7 @@ path:
   to: 稲城市矢野口3302番地先まで
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
       pb: !4v1795790799223
-    route: !4v1795790799223
+  route: !4v1795790799223
 path:
   from: 新宿区新宿3丁目1番13号先
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
@@ -333,7 +333,7 @@ path:
   to: 新宿区内藤町87番地先（新宿御苑トンネル）
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
       pb: !4v1795790799223
-    route: !4v1795790799223
+  route: !4v1795790799223
 path:
   from: 新宿区大京町29番地先
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
@@ -341,7 +341,7 @@ path:
   to: 新宿区信濃町35番地先南東角
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
       pb: !4v1795790799223
-    route: !4v1795790799223
+  route: !4v1795790799223
 path:
   from: 中央区日本橋1丁目18番1号先
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
@@ -349,7 +349,7 @@ path:
   to: 中央区日本橋2丁目13番12号先(地下道)
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
       pb: !4v1795790799223
-    route: !4v1795790799223
+  route: !4v1795790799223
 path:
   from: 中央区日本橋2丁目12番10号先
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
@@ -357,7 +357,7 @@ path:
   to: 中央区京橋1丁目16番10号先(地下道)
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
       pb: !4v1795790799223
-    route: !4v1795790799223
+  route: !4v1795790799223
 path:
   from: 中央区京橋2丁目16番先
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
@@ -365,7 +365,7 @@ path:
   to: 中央区銀座1丁目18番8号先(地下道)
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
       pb: !4v1795790799223
-    route: !4v1795790799223
+  route: !4v1795790799223
 path:
   from: 中央区銀座1丁目20番14号先
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
@@ -373,7 +373,7 @@ path:
   to: 中央区銀座7丁目14番1号先（地下道）
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
       pb: !4v1795790799223
-    route: !4v1795790799223
+  route: !4v1795790799223
 path:
   from: 港区新橋2丁目20番1号先
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
@@ -381,7 +381,7 @@ path:
   to: 中央区銀座7丁目13番10号先
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
       pb: !4v1795790799223
-    route: !4v1795790799223
+  route: !4v1795790799223
 path:
   from: 干代田区永田町2丁目18番1号先
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
@@ -389,7 +389,7 @@ path:
   to: 港区赤坂3丁目21番17号先
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
       pb: !4v1795790799223
-    route: !4v1795790799223
+  route: !4v1795790799223
 path:
   from: 渋谷区南平台町1番10号先
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
@@ -397,7 +397,7 @@ path:
   to: 目黒区青葉台3丁目6番先（アンダーパス内）
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
       pb: !4v1795790799223
-    route: !4v1795790799223
+  route: !4v1795790799223
 path:
   from: 世田谷区三軒茶屋2丁目1番1号先
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
@@ -405,7 +405,7 @@ path:
   to: 世田谷区太子堂2丁目14番先（上りオーバーパス部）
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
       pb: !4v1795790799223
-    route: !4v1795790799223
+  route: !4v1795790799223
 path:
   from: 渋谷区松濤2丁目11番12号先
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
@@ -413,7 +413,7 @@ path:
   to: 目黒区青葉台4丁目1番11号先(渋目陸橋)
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
       pb: !4v1795790799223
-    route: !4v1795790799223
+  route: !4v1795790799223
 path:
   from: 目黒区東山2丁目2番5号先
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
@@ -421,7 +421,7 @@ path:
   to: 目黒区大橋1丁目1番11号先(菅刈陸橋上)
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
       pb: !4v1795790799223
-    route: !4v1795790799223
+  route: !4v1795790799223
 path:
   from: 中央区銀座5丁目1番1号先
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
@@ -429,7 +429,7 @@ path:
   to: 千代田区日比谷公園1番1号先
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
       pb: !4v1795790799223
-    route: !4v1795790799223
+  route: !4v1795790799223
 path:
   from: 東大和市狭山1丁目838番地先
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
@@ -437,7 +437,7 @@ path:
   to: 東大和市芋窪1丁目2140番地先
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
       pb: !4v1795790799223
-    route: !4v1795790799223
+  route: !4v1795790799223
 path:
   from: 葛飾区柴又7丁目5番1号先から
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
@@ -445,7 +445,7 @@ path:
   to: 葛飾区柴又7丁目17番先まで
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
       pb: !4v1795790799223
-    route: !4v1795790799223
+  route: !4v1795790799223
 path:
   from: 葛飾区西亀有1丁目23番先から
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
@@ -453,7 +453,7 @@ path:
   to: 葛飾区西亀有3丁目23番先まで
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
       pb: !4v1795790799223
-    route: !4v1795790799223
+  route: !4v1795790799223
 path:
   from: 葛飾区西亀有1丁目22番先から
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
@@ -461,7 +461,7 @@ path:
   to: 葛飾区西亀有1丁目22番先まで
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
       pb: !4v1795790799223
-    route: !4v1795790799223
+  route: !4v1795790799223
 path:
   from: 葛飾区西亀有3丁目19番先から
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
@@ -469,7 +469,7 @@ path:
   to: 葛飾区西亀有3丁目19番16号先まで
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
       pb: !4v1795790799223
-    route: !4v1795790799223
+  route: !4v1795790799223
 path:
   from: 葛飾区西亀有1丁目28番1号先から
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
@@ -477,7 +477,7 @@ path:
   to: 葛飾区西亀有1丁目28番1号先まで
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
       pb: !4v1795790799223
-    route: !4v1795790799223
+  route: !4v1795790799223
 path:
   from: 葛飾区西亀有3丁目32番先から
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
@@ -485,7 +485,7 @@ path:
   to: 葛飾区西亀有3丁目32番3号先まで
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
       pb: !4v1795790799223
-    route: !4v1795790799223
+  route: !4v1795790799223
 path:
   from: 葛飾区西亀有3丁目21番20号先から
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
@@ -493,7 +493,7 @@ path:
   to: 葛飾区西亀有3丁目21番14号先まで
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
       pb: !4v1795790799223
-    route: !4v1795790799223
+  route: !4v1795790799223
 path:
   from: 東大和市多摩湖1丁目401番地先
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
@@ -501,7 +501,7 @@ path:
   to: 東大和市多摩湖2丁目128番地先
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
       pb: !4v1795790799223
-    route: !4v1795790799223
+  route: !4v1795790799223
 path:
   from: 東大和市多摩湖2丁目128番地先
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
@@ -509,7 +509,7 @@ path:
   to: 東大和市多摩湖3丁目2648番地先
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
       pb: !4v1795790799223
-    route: !4v1795790799223
+  route: !4v1795790799223
 path:
   from: 東大和市清水1丁目745番地先から
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
@@ -517,7 +517,7 @@ path:
   to: 東大和市多摩湖4丁目683番地先
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
       pb: !4v1795790799223
-    route: !4v1795790799223
+  route: !4v1795790799223
 path:
   from: 練馬区光が丘3丁目7番先
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
@@ -525,7 +525,7 @@ path:
   to: 練馬区高松5丁目12番先まで
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
       pb: !4v1795790799223
-    route: !4v1795790799223
+  route: !4v1795790799223
 path:
   from: 練馬区高松5丁目13番先
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
@@ -533,7 +533,7 @@ path:
   to: 練馬区光が丘2丁目9番先
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
       pb: !4v1795790799223
-    route: !4v1795790799223
+  route: !4v1795790799223
 path:
   from: 練馬区光が丘2丁目2番先から
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
@@ -541,7 +541,7 @@ path:
   to: 練馬区光が丘5丁目4番先まで
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
       pb: !4v1795790799223
-    route: !4v1795790799223
+  route: !4v1795790799223
 path:
   from: 葛飾区東金町5丁目52番8号先から
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
@@ -549,7 +549,7 @@ path:
   to: 葛飾区東水元6丁目4番3号先まで
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
       pb: !4v1795790799223
-    route: !4v1795790799223
+  route: !4v1795790799223
 path:
   from: 中央区晴海1丁目7番先
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
@@ -557,7 +557,7 @@ path:
   to: 江東区豊洲1丁目1番先晴海通り下り車線（オーバーパス上）
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
       pb: !4v1795790799223
-    route: !4v1795790799223
+  route: !4v1795790799223
 path:
   from: 大田区京浜島2丁目13番7号先
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
@@ -565,7 +565,7 @@ path:
   to: 大田区羽田空港3丁目5番2号先
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
       pb: !4v1795790799223
-    route: !4v1795790799223
+  route: !4v1795790799223
 path:
   from: 大田区羽田空港3丁目5番1号先
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
@@ -573,7 +573,7 @@ path:
   to: 大田区京浜島1丁目4番先
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
       pb: !4v1795790799223
-    route: !4v1795790799223
+  route: !4v1795790799223
 path:
   from: 港区海岸3丁目30番1号先
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
@@ -581,7 +581,7 @@ path:
   to: 港区台場1丁目2番先(臨港道路入口交差点～台場1-2）
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
       pb: !4v1795790799223
-    route: !4v1795790799223
+  route: !4v1795790799223
 path:
   from: 港区台場1丁目3番先
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
@@ -589,7 +589,7 @@ path:
   to: 港区海岸3丁目22番先(台場1-3～臨港道路入口交差点）
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
       pb: !4v1795790799223
-    route: !4v1795790799223
+  route: !4v1795790799223
 path:
   from: 江東区青海3丁目1番1号先
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
@@ -597,7 +597,7 @@ path:
   to: 江東区青海1丁目3番12号先
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
       pb: !4v1795790799223
-    route: !4v1795790799223
+  route: !4v1795790799223
 path:
   from: 足立区千住2丁目5番地先西角
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
@@ -605,7 +605,7 @@ path:
   to: 足立区千住2丁目8番地先南角
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
       pb: !4v1795790799223
-    route: !4v1795790799223
+  route: !4v1795790799223
 path:
   from: 練馬区南田中2丁目17番先
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
@@ -613,7 +613,7 @@ path:
   to: 杉並区清水3丁目16番先井荻トンネル内（内回り）
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
       pb: !4v1795790799223
-    route: !4v1795790799223
+  route: !4v1795790799223
 path:
   from: 江東区青海1丁目無番地先湾岸アンダー出入口
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
@@ -621,7 +621,7 @@ path:
   to: 港区台場1丁目3番先湾岸アンダー出入口
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
       pb: !4v1795790799223
-    route: !4v1795790799223
+  route: !4v1795790799223
 path:
   from: 江戸川区江戸川6丁目43番5号先
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
@@ -629,7 +629,7 @@ path:
   to: 江戸川区江戸川6丁目42番33号先
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
       pb: !4v1795790799223
-    route: !4v1795790799223
+  route: !4v1795790799223
 path:
   from: 葛飾区高砂3丁目13番14号先線路際
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
@@ -637,7 +637,7 @@ path:
   to: 葛飾区細田4丁目12番先、葛飾区細田4丁目11番先、葛飾区細田4丁目15番先、葛飾区鎌倉2丁目9番12号先及び葛飾区鎌倉2丁目12番1号先線路際を経て葛飾区高砂3丁目13番14号先線路際までを結ぶ線の内側道路
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
       pb: !4v1795790799223
-    route: !4v1795790799223
+  route: !4v1795790799223
 path:
   from: 昭島市玉川町1丁目7番先南西角
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
@@ -645,4 +645,4 @@ path:
   to: 昭島市福島町村山街道踏切先南西角、昭島市玉川町1丁目2番6号先、昭島市玉川町1丁目4番1号先、昭島市玉川町1丁目4番4号先及び昭島市玉川町1丁目10番16号先を経て昭島市玉川町1丁目7番先南西角までを結ぶ線の内側道路(東中神駅前ロータリーを含む)
     gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9
       pb: !4v1795790799223
-    route: !4v1795790799223
+  route: !4v1795790799223
