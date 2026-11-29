@@ -1,6 +1,0 @@
-wget https://www.jmpsa.or.jp/society/roadinfo/area-119-123.html
-
-grep -E 'txt">(.*)～<br />(.*)</td>' area-119-123.html 
-sed -nE 's|.*txt">(.*)～<br />(.*)</td>|path:\n  from: \1\n  to: \2|p' area-119-123.html
-sed -nE 's|.*txt">(.*)～<br />(.*)</td>|path:\n  from: \1\n    gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9\n  to: \2\n    gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9|p' area-119-123.html
-sed -nE 's|.*txt">(.*)～<br />(.*)</td>|path:\n  from: \1\n    gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9\n      pb: !4v1795790799223\n  to: \2\n    gsvurl: https://maps.app.goo.gl/3jus64SrGNYpALen9\n      pb: !4v1795790799223\n  route: !4v1795790799223|p' area-119-123.html
