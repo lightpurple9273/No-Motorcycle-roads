@@ -1,0 +1,36 @@
+name: publish_on_web
+
+on:
+  workflow_dispatch:
+
+jobs:
+  gen-html-from-yaml:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: checkout main
+        uses: actions/checkout@v7
+        with:
+          ref: main
+          path: main
+          
+      - name: gen webpage
+        run:
+          echo "gen html"
+          
+      - name: checkoutweb
+        uses: actions/checkout@v7
+        with: 
+            ref: web
+            path: web
+
+      - name: save the webpage in the web branch
+        working-directory: web
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html
+          git commit -m "Update webpage"
+          git push
+      
